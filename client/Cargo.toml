@@ -1,0 +1,16 @@
+[package]
+name = "epicube-moba"
+version = "0.1.0"
+description = "Epicube MOBA : le jeu (fenêtre, rendu, interface)."
+license = "MIT"
+edition = "2021"
+
+[dependencies]
+shared = { path = "../shared", package = "epicube-moba-shared" }
+wgpu = { version = "0.19.4", features = ["vulkan-portability"] }
+winit = "0.29"
+glam = "0.27"
+bytemuck = { version = "1", features = ["derive"] }
+pollster = "0.3"
+fontdue = "0.9"
+png = "0.17"

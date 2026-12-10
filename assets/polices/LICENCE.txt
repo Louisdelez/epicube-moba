@@ -1,0 +1,4 @@
+M PLUS Rounded 1c (Bold, ExtraBold)
+Copyright The M+ FONTS Project Authors.
+Source : https://github.com/google/fonts/tree/main/ofl/mplusrounded1c
+Licence : SIL Open Font License 1.1 - https://openfontlicense.org

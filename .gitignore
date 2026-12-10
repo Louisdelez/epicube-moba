@@ -1,0 +1,22 @@
+# Compilation et versions empaquetées
+/target/
+/dist/
+
+# Réglages du joueur
+parametres.cfg
+
+# Captures de travail (les images de la documentation sont dans docs/images)
+/captures/
+*.bmp
+
+# Études de référence : documents d'autres jeux, à ne pas publier
+/references/
+
+# Sauvegardes automatiques de Blender
+*.blend1
+
+# Système
+.DS_Store
+Thumbs.db
+*.swp
+__pycache__/

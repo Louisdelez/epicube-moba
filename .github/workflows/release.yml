@@ -1,0 +1,54 @@
+name: Release
+
+# Une étiquette « v… » poussée sur le dépôt compile le jeu et son serveur pour les trois
+# systèmes et attache une archive par système à la release du même nom. Epicube Hub relit
+# ensuite la release et propose la mise à jour aux joueurs.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: linux-x86_64, os: ubuntu-latest, target: x86_64-unknown-linux-gnu, ext: '' }
+          - { name: windows-x86_64, os: windows-latest, target: x86_64-pc-windows-msvc, ext: '.exe' }
+          - { name: macos-arm64, os: macos-latest, target: aarch64-apple-darwin, ext: '' }
+          - { name: macos-x86_64, os: macos-latest, target: x86_64-apple-darwin, ext: '' }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bibliothèques de l'affichage (Linux)
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y pkg-config libudev-dev libwayland-dev libxkbcommon-dev
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - name: Compilation
+        run: cargo build --locked --release --target ${{ matrix.target }} -p epicube-moba -p epicube-moba-server
+      - name: Archive
+        shell: bash
+        run: |
+          dir="epicube-moba-${{ github.ref_name }}-${{ matrix.name }}"
+          mkdir -p "$dir/assets/modeles_blender" "$dir/docs"
+          cp "target/${{ matrix.target }}/release/epicube-moba${{ matrix.ext }}" "target/${{ matrix.target }}/release/epicube-moba-server${{ matrix.ext }}" "$dir/"
+          cp assets/modeles_blender/*.fmsh "$dir/assets/modeles_blender/"
+          cp README.md LICENSE CREDITS.md CHANGELOG.md "$dir/"
+          cp docs/INSTALLATION.md docs/JOUER.md docs/OBJETS.md docs/SERVEUR.md "$dir/docs/"
+          if [ "${{ runner.os }}" = "Windows" ]; then
+            7z a "$dir.zip" "$dir" > /dev/null
+            echo "ARCHIVE=$dir.zip" >> "$GITHUB_ENV"
+          else
+            tar czf "$dir.tar.gz" "$dir"
+            echo "ARCHIVE=$dir.tar.gz" >> "$GITHUB_ENV"
+          fi
+      - name: Ajout à la release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ env.ARCHIVE }}

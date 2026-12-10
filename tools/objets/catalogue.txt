@@ -1,0 +1,278 @@
+# Catalogue des objets de Epicube MOBA — source unique.
+# tools/objets/generer.py en tire shared/src/items.rs (le jeu) et assets/ui/GUIDE_ILLUSTRATION_OBJETS.md.
+#
+# clé | Nom | palier classe icône | composants (a+b) ou - | prix (base) ou supplément (recette) | statistiques | effets | motif visuel
+# palier : 0 départ, 1 base, 2 intermédiaire, 3 légendaire, 4 bottes, 5 consommable
+# classe : A combattant, T tireur, S assassin, M mage, D défenseur, U soutien
+# statistiques : ad ap hp mana armor mr as crit ls haste ms regen mregen leth apen mpen mpenp omni ten
+
+# ------------------------------------------------------------------ départ (12)
+s_bokken | Bokken d'apprenti | 0 A 0 | - | 450 | ad8 hp80 ls.03 | | sabre d'entraînement en bois clair, ruban rouge
+s_tessen | Éventail d'apprentie | 0 M 27 | - | 400 | ap15 hp70 | ManaFlow:2 | petit éventail de papier bleu, pompon
+s_tate | Pavois de bambou | 0 D 22 | - | 450 | hp110 regen1.5 | Guard:5 | bouclier de lattes de bambou liées de corde
+s_omamori | Omamori du voyageur | 0 U 1 | - | 400 | hp60 mana120 regen1 | | pochette porte-bonheur brodée, cordon noué
+s_kama | Faucille du moissonneur | 0 A 19 | - | 450 | ad6 | OnHit:6 Bounty:1 | faucille à riz, manche court, épi doré
+s_chochin | Lanterne du pèlerin | 0 U 47 | - | 400 | hp80 mregen1 | Income:2 | lanterne de papier ronde, flamme chaude
+s_shakujo | Bâton de pèlerin | 0 U 9 | - | 400 | ap12 mregen1 | Income:2 | bâton à anneaux de métal tintants
+s_kiseru | Pipe du vieux sage | 0 M 15 | - | 350 | mana150 haste5 | | longue pipe fine, volute de fumée bleue
+s_hachimaki | Hachimaki du débutant | 0 T 23 | - | 400 | as.10 hp40 | | bandeau blanc au soleil rouge, nœud flottant
+s_tanuki | Amulette du tanuki | 0 U 34 | - | 450 | regen2 hp60 | Hunter:.2 | statuette de tanuki ventru, feuille sur la tête
+s_kitsune | Croc du kitsune | 0 S 5 | - | 450 | ad5 omni.03 | Hunter:.2 | croc blanc monté en pendentif, perle rouge
+s_kappa | Carapace du kappa | 0 D 34 | - | 450 | hp100 | Hunter:.2 | petite carapace verte, coupelle d'eau
+
+# ------------------------------------------------------------------ base (37)
+tanto | Tantō | 1 A 5 | - | 350 | ad10 | | poignard droit, garde ronde
+wakizashi | Wakizashi | 1 A 0 | - | 875 | ad25 | | sabre court, tresse bleue
+nodachi | Nodachi brut | 1 A 11 | - | 1300 | ad40 | | très long sabre sans ornement, lame large
+sutra | Rouleau de sutra | 1 M 1 | - | 400 | ap20 | | rouleau de papier noué d'un cordon violet
+perle | Perle de marée | 1 M 29 | - | 850 | ap45 | | grosse perle nacrée, reflets bleus
+gemme | Gemme de foudre | 1 M 6 | - | 1250 | ap65 | | cristal violet parcouru d'éclairs
+corail | Magatama de corail | 1 D 2 | - | 400 | hp150 | | perle en virgule rouge corail
+obi | Obi renforcé | 1 D 3 | - | 900 | hp350 | | large ceinture de tissu, plaque de fer
+azur | Magatama d'azur | 1 M 6 | - | 350 | mana250 | | perle en virgule bleu profond
+larme | Larme de la source | 1 M 6 | - | 400 | mana240 | ManaFlow:3 | goutte de cristal bleu clair
+bambou | Plastron de bambou | 1 D 3 | - | 300 | armor15 | | plastron de lattes de bambou vernies
+kusari | Cotte de mailles kusari | 1 D 17 | - | 800 | armor40 | | chemise de mailles sombre
+priere | Voile de prière | 1 D 4 | - | 400 | mr25 | | voile de soie turquoise brodé
+moine | Manteau du moine | 1 D 4 | - | 800 | mr45 | | ample manteau safran
+kunai | Kunai | 1 T 5 | - | 300 | as.12 | | lame de jet à anneau, ruban
+hankyu | Arc court hankyū | 1 T 13 | - | 700 | as.25 | | petit arc de bambou, corde rouge
+grue | Plume de grue | 1 T 25 | - | 600 | crit.15 | | plume blanche à pointe noire
+grelot | Grelot du vent | 1 U 23 | - | 400 | ms.08 | | grelot doré, ruban flottant
+calebasse | Calebasse de sang | 1 A 20 | - | 900 | ad15 ls.07 | | gourde rouge sombre, bouchon noir
+clepsydre | Clepsydre de bambou | 1 U 45 | - | 400 | haste10 | | horloge à eau en tronçon de bambou
+juzu | Perles de prière juzu | 1 D 31 | - | 300 | regen2.5 | | chapelet de perles de bois, pompon
+encens | Bâtonnets d'encens | 1 U 15 | - | 250 | mregen1.5 | | trois bâtonnets fumants dans un bol
+dent | Dent de loup | 1 A 5 | - | 600 | ad8 omni.04 | | canine montée sur cordon de cuir
+noeud | Nœud de courage | 1 D 31 | - | 500 | hp60 ten.15 | | gros nœud de corde rouge tressée
+obsidienne | Éclat d'obsidienne | 1 S 5 | - | 650 | ad10 leth6 | | éclat de roche noire tranchante
+aiguille | Aiguille d'acupuncture | 1 M 25 | - | 650 | ap15 mpen6 | | fine aiguille d'argent, pointe lumineuse
+dard | Dard de frelon | 1 T 25 | - | 550 | as.08 | OnHit:12 | dard jaune et noir, goutte de venin
+ruban | Ruban de vent | 1 T 23 | - | 500 | as.10 ms.04 | | long ruban vert pâle tourbillonnant
+sode | Épaulière sode | 1 D 22 | - | 650 | hp120 armor12 | | épaulière de plaques laquées
+echarpe | Écharpe de moine | 1 D 4 | - | 650 | hp120 mr14 | | écharpe orange nouée
+encrier | Encrier de calligraphe | 1 M 1 | - | 600 | ap20 mana150 | | pierre à encre et bâton d'encre
+massette | Massette de bois | 1 A 33 | - | 700 | ad12 hp120 | | maillet de bois cerclé de fer
+griffe | Griffe de chat | 1 T 5 | - | 650 | ad10 as.12 | | griffe courbe d'acier, poignée de tissu
+daruma | Poupée daruma | 1 M 2 | - | 700 | ap20 hp120 | | poupée ronde rouge, un seul œil peint
+fude | Pinceau fude | 1 M 9 | - | 650 | ap15 haste8 | | pinceau de calligraphie, pointe d'encre
+affutoir | Pierre à affûter | 1 A 34 | - | 650 | ad12 haste8 | | pierre grise mouillée, étincelle
+gourde | Gourde de saké | 1 U 20 | - | 600 | hp120 haste8 | | gourde blanche à cordon rouge
+
+# ------------------------------------------------------------------ bottes (14)
+waraji | Sandales waraji | 4 U 7 | - | 300 | ms.25 | | sandales de paille tressée
+b_geta | Geta ferrées | 4 D 7 | waraji+bambou | 500 | ms.45 armor20 | Guard:6 | socques de bois à dents de fer
+b_tabi | Tabi du moine | 4 D 7 | waraji+priere | 450 | ms.45 mr25 ten.25 | | chaussons blancs à orteil séparé
+b_vent | Sandales du vent | 4 U 10 | waraji+grelot | 300 | ms.60 | | sandales ailées vert tendre
+b_erudit | Zōri de l'érudit | 4 M 7 | waraji+clepsydre | 300 | ms.45 haste15 | | sandales plates, lanière violette
+b_archer | Jambières de l'archer | 4 T 7 | waraji+kunai | 500 | ms.45 as.30 | | jambières légères, plumes
+b_sorcier | Sandales du sorcier | 4 M 7 | waraji+aiguille | 250 | ms.45 mpen14 | | sandales noires, runes lumineuses
+b_ombre | Chaussons de l'ombre | 4 S 7 | waraji+obsidienne | 250 | ms.45 leth9 | | chaussons noirs silencieux
+b_coureur | Sandales du messager | 4 U 10 | waraji+ruban | 300 | ms.40 | Momentum:.5 | sandales rouges, nuage de poussière
+b_marchand | Sandales du marchand | 4 U 7 | waraji+gourde | 200 | ms.45 hp100 | Income:3 | sandales usées, bourse accrochée
+b_samourai | Jambières du samouraï | 4 A 7 | waraji+corail | 500 | ms.45 hp250 | | jambières laquées rouges
+b_brume | Sandales de brume | 4 U 7 | waraji+juzu | 400 | ms.45 regen4 mregen2 | | sandales enveloppées de vapeur
+b_tonnerre | Sandales du tonnerre | 4 T 10 | waraji+dard | 300 | ms.45 as.10 | Swift:.2 | sandales jaunes, éclairs aux talons
+b_geant | Geta du géant | 4 D 7 | waraji+sode | 400 | ms.40 hp200 armor15 mr15 | | énormes socques de pierre
+
+# ------------------------------------------------------------------ consommables (6, plus la potion de soin)
+c_mochi | Mochi revigorant | 5 U 38 | - | 150 | | Heal:300 | boulette de riz rose sur une feuille
+c_the | Thé vert de la source | 5 U 20 | - | 120 | | Mana:400 | bol de thé fumant vert clair
+c_sake | Saké du guerrier | 5 A 20 | - | 500 | | ElixAd:25 | flacon rouge, sceau de force
+c_encens | Encens du sage | 5 M 15 | - | 500 | | ElixAp:45 | bâton d'encens violet, fumée étoilée
+c_bouillon | Bouillon de fer | 5 D 34 | - | 500 | | ElixHp:300 | marmite noire, vapeur grise
+c_lanterne | Lanterne de rechange | 5 U 47 | - | 75 | | WardRefill:1 | petite lanterne de guet pliée
+
+# ------------------------------------------------------------------ intermédiaires (52)
+e_daisho | Lames jumelles daishō | 2 A 42 | wakizashi+tanto | 300 | ad38 haste10 | | paire sabre long et sabre court croisés
+e_ono | Hache de bûcheron ono | 2 A 19 | massette+tanto | 250 | ad25 hp200 | | hache à large fer, manche de bois
+e_fer | Fer de naginata | 2 A 0 | wakizashi+affutoir | 200 | ad35 haste12 | | lame courbe de lance, sans hampe
+e_soif | Lame assoiffée | 2 A 11 | calebasse+tanto | 250 | ad28 ls.10 | | lame rouge, gouttes
+e_kanabo | Masse kanabō | 2 A 33 | massette+obsidienne | 250 | ad25 hp150 apen.10 | | massue cloutée de fer
+e_maillet | Maillet de forge | 2 A 33 | massette+corail | 200 | ad15 hp300 | | gros maillet de forgeron, braises
+e_iai | Fourreau d'iaijutsu | 2 A 21 | affutoir+azur | 300 | ad15 mana200 haste10 | Spellblade:.6 | fourreau bleu d'où sort un éclair de lame
+e_crocs | Collier de crocs | 2 A 31 | dent+tanto | 250 | ad22 omni.07 | | collier de canines sur cordon
+e_lutteur | Brassards du lutteur | 2 A 22 | massette+noeud | 200 | ad15 hp200 ten.20 | | brassards de corde et de cuir
+e_yumi | Arc de chasse yumi | 2 T 13 | hankyu+kunai | 250 | as.40 | | grand arc asymétrique
+e_carquois | Carquois de plumes de grue | 2 T 26 | grue+tanto | 250 | ad15 crit.20 | | carquois laqué, flèches blanches
+e_yugake | Gant d'archer yugake | 2 T 26 | grue+kunai | 200 | as.15 crit.18 | | gant de cuir à trois doigts
+e_frelon | Flèches de frelon | 2 T 26 | dard+kunai | 250 | as.22 | OnHit:22 | flèches rayées jaune et noir
+e_bandeau | Bandeau du vent | 2 T 23 | ruban+grelot | 200 | as.18 ms.08 | | bandeau vert, traînées de vent
+e_faucon | Serre de faucon | 2 T 35 | griffe+grue | 250 | ad15 as.15 crit.15 | | serre d'acier, plume brune
+e_taiko | Petit tambour d'orage | 2 T 37 | dard+ruban | 300 | as.20 ms.04 | Energize:50 | tambour à tomoe, éclair
+e_barbelee | Pointe barbelée | 2 T 25 | tanto+kunai | 350 | ad12 as.15 | Wound:1 | pointe de flèche à ardillons
+e_soie | Corde de soie rouge | 2 T 13 | calebasse+kunai | 200 | ad18 as.15 ls.08 | | corde d'arc rouge enroulée
+e_shinobi | Lame du shinobi | 2 S 5 | obsidienne+tanto | 250 | ad25 leth10 | | sabre droit noir, garde carrée
+e_cape | Cape d'ombre | 2 S 18 | obsidienne+priere | 250 | ad15 leth6 mr25 | | cape noire à doublure violette
+e_kusarigama | Kusarigama | 2 S 35 | obsidienne+affutoir | 250 | ad25 leth8 haste10 | | faucille reliée à une chaîne lestée
+e_fumee | Bombe fumigène | 2 S 29 | obsidienne+grelot | 250 | ad15 leth8 ms.06 | | boule noire, mèche, fumée grise
+e_fugu | Fiole de venin de fugu | 2 S 20 | obsidienne+dent | 250 | ad20 leth6 omni.05 | | fiole verte, poisson-globe gravé
+e_nekote | Griffes neko-te | 2 S 35 | griffe+obsidienne | 200 | ad22 as.12 leth7 | | bagues à griffes d'acier
+e_makibishi | Chausse-trappes makibishi | 2 S 24 | obsidienne+corail | 250 | ad12 leth6 hp200 | Chill:.2 | pointes de fer en étoile
+e_menpo | Demi-masque menpō | 2 S 41 | affutoir+noeud | 250 | ad15 hp60 haste10 ten.20 | | masque de fer couvrant la mâchoire
+e_gohei | Baguette de saule gohei | 2 M 9 | perle+sutra | 250 | ap65 | | baguette à bandes de papier en zigzag
+e_haiku | Recueil de haïkus | 2 M 1 | fude+sutra | 250 | ap40 haste15 | | petit livre relié de fil, feuille d'érable
+e_miroir | Miroir de bronze | 2 M 22 | encrier+azur | 250 | ap35 mana400 | | miroir rond poli, reflet bleu
+e_braise | Braise de kitsune | 2 M 28 | sutra+corail | 300 | ap30 hp200 | Burn:.02 | flamme bleue flottante
+e_givre | Aiguilles de givre | 2 M 24 | aiguille+sutra | 250 | ap40 mpen10 | | faisceau d'aiguilles de glace
+e_ames | Lanterne aux âmes | 2 M 47 | daruma+sutra | 250 | ap40 hp200 | | lanterne pâle, feu follet à l'intérieur
+e_plumes | Éventail de plumes | 2 M 27 | sutra+grelot | 250 | ap35 ms.08 | | éventail de plumes blanches
+e_talisman | Talisman de foudre | 2 M 37 | aiguille+fude | 200 | ap35 haste10 mpen6 | | bande de papier, kanji de foudre
+e_sablier | Sablier figé | 2 M 45 | sutra+bambou | 350 | ap30 armor20 | | sablier dont le sable ne coule plus
+e_brume | Voile de brume | 2 M 18 | sutra+priere | 300 | ap30 mr30 | | voile gris perle vaporeux
+e_calice_m | Calice de la source | 2 M 20 | larme+encrier | 200 | ap25 mana400 | ManaFlow:4 | coupe de pierre, eau lumineuse
+e_do | Cuirasse dō laquée | 2 D 17 | kusari+bambou | 200 | armor55 | | cuirasse rouge à lacets dorés
+e_kabuto | Kabuto de fer | 2 D 43 | sode+corail | 250 | hp350 armor20 | | casque à couvre-nuque
+e_chataigne | Gilet de bogues | 2 D 24 | bambou+bambou | 200 | armor35 | Thorns:15 | gilet hérissé de piquants de châtaigne
+e_pelerin | Manteau de pèlerin | 2 D 4 | moine+priere | 200 | mr60 | | manteau blanc, chapeau de paille
+e_yurei | Capuche de yūrei | 2 D 18 | echarpe+corail | 250 | hp350 mr25 | | capuche blanche de fantôme
+e_sumo | Ceinture du sumotori | 2 D 3 | obi+corail | 200 | hp550 | | épaisse ceinture mawashi
+e_brassard | Brassard du gardien | 2 D 22 | sode+juzu | 250 | hp200 armor20 regen3 | Guard:6 | brassard à plaque gravée
+e_pierre | Pierre de braise | 2 D 34 | corail+bambou | 300 | hp200 armor15 | Scorch:10 | galet rougeoyant fissuré
+e_gantelet | Gantelet de givre | 2 D 21 | bambou+azur | 250 | armor25 mana250 haste10 | | gantelet bleu givré
+e_egide | Égide de papier consacré | 2 D 22 | priere+corail | 250 | hp200 mr25 | Lifeline:150 | bouclier de bandes de papier sacré
+e_ecaille | Écaille de tortue | 2 D 34 | kusari+juzu | 200 | armor45 regen4 | | plaque d'écaille hexagonale
+e_kagura | Grelots kagura | 2 U 31 | encens+gourde | 250 | hp150 haste10 mregen2 | Income:2 | grappe de grelots à rubans
+e_nobori | Bannière nobori | 2 U 46 | gourde+bambou | 250 | hp150 armor15 haste10 | Aura:8 | bannière verticale sur hampe
+e_encensoir | Encensoir de bronze | 2 U 15 | encens+sutra | 250 | ap30 mregen2.5 haste5 | | brûle-parfum à trois pieds
+e_bol | Bol à thé sacré | 2 U 20 | encens+priere | 250 | mr30 mregen3 haste10 | | bol de céramique craquelée
+
+# ------------------------------------------------------------------ légendaires — combattant (22)
+a_shogun | Katana du shogun | 3 A 12 | e_daisho+wakizashi | 700 | ad70 haste15 | Giant:.10 | katana à garde dorée, fourreau noir
+a_naginata | Naginata du dragon | 3 A 19 | e_fer+obi | 700 | ad50 hp350 haste15 | Chill:.2 | longue lance à lame courbe, dragon enroulé
+a_odachi | Ōdachi brise-rangs | 3 A 11 | e_kanabo+wakizashi | 650 | ad55 hp200 apen.30 | | sabre immense porté sur l'épaule
+a_buveuse | Lame buveuse de sang | 3 A 11 | e_soif+wakizashi | 800 | ad60 ls.15 | Lifeline:250 | lame cramoisie aux veines sombres
+a_bucheron | Hache du bûcheron céleste | 3 A 19 | e_ono+affutoir | 700 | ad45 hp400 haste15 | Swift:.2 | hache dorée, copeaux lumineux
+a_iaito | Iaitō de l'éclair | 3 A 21 | e_iai+wakizashi | 600 | ad40 mana300 haste20 | Spellblade:1 | sabre dégainé en un éclair bleu
+a_tetsubo | Tetsubō de l'oni | 3 A 33 | e_maillet+nodachi | 500 | ad55 hp450 | OnHitHp:.03 | énorme massue de fer cloutée, rouge
+a_loup | Croc du loup blanc | 3 A 5 | e_crocs+massette | 700 | ad45 hp250 omni.10 | | grande dague d'ivoire, fourrure blanche
+a_yari | Lance yari du capitaine | 3 A 25 | e_fer+griffe | 700 | ad50 as.20 haste10 | Siege:.2 | lance droite, fanion
+a_neuf | Sabre des neuf queues | 3 A 12 | e_daisho+e_crocs | 400 | ad65 omni.08 haste15 | TrophyAd:4 | sabre orné de neuf pompons de renard
+a_yokozuna | Brassards du yokozuna | 3 A 22 | e_lutteur+obi | 600 | ad30 hp550 ten.25 | HpAd:.02 | brassards de corde sacrée blanche
+a_sismique | Kanabō sismique | 3 A 36 | e_maillet+e_kanabo | 500 | ad45 hp400 apen.15 | ActSlow:.4 | massue frappant le sol, fissures
+a_maree | Lame de la marée | 3 A 21 | e_iai+obi | 600 | ad35 hp350 mana300 haste15 | Spellblade:.7 ManaAd:.02 | sabre bleu ondulé comme une vague
+a_faux | Faux du moissonneur d'âmes | 3 A 19 | e_soif+e_ono | 500 | ad55 hp250 ls.10 | Execute:.05 | grande faux, feux follets
+a_duelliste | Wakizashi du duelliste | 3 A 42 | e_daisho+griffe | 600 | ad55 as.20 haste10 | Rage:.04 | sabre court et main-gauche croisés
+a_serment | Épée du serment brisé | 3 A 0 | e_kanabo+calebasse | 600 | ad50 hp150 ls.08 apen.15 | Wound:1 | lame ébréchée, ruban déchiré
+a_pont | Hallebarde du gardien du pont | 3 A 19 | e_ono+kusari | 600 | ad35 hp350 armor40 | Thorns:20 | hallebarde massive, lanterne de pont
+a_soleil | Lame du soleil levant | 3 A 12 | e_fer+e_maillet | 500 | ad55 hp350 haste15 | Scorch:15 | sabre doré, disque solaire rouge
+a_tempete | Glaive de la tempête | 3 A 0 | e_fer+ruban | 700 | ad50 as.15 ms.06 haste10 | Swift:.2 | glaive entouré de bourrasques
+a_fuji | Masse du mont Fuji | 3 A 36 | e_maillet+obi | 700 | ad25 hp800 | HpAd:.025 | masse de pierre à sommet enneigé
+a_kusanagi | Kusanagi, lame des herbes | 3 A 12 | e_daisho+nodachi | 500 | ad85 | Giant:.15 | épée droite antique, herbes couchées
+a_tengu | Haches jumelles des tengu | 3 A 42 | e_ono+hankyu | 650 | ad40 hp250 as.30 | OnHit:25 | deux hachettes à plumes noires
+
+# ------------------------------------------------------------------ légendaires — tireur (21)
+t_archer | Yumi du grand archer | 3 T 13 | e_yumi+e_carquois | 500 | ad30 as.40 crit.25 | | très grand arc laqué noir et or
+t_lune | Arc de la lune rousse | 3 T 13 | e_carquois+nodachi | 500 | ad65 crit.25 | CritPower:.25 | arc en croissant de lune orangé
+t_frelon | Arc du frelon géant | 3 T 13 | e_frelon+hankyu | 600 | as.55 | OnHit:40 | arc rayé, dard à la poupée
+t_raijin | Tambours du dieu tonnerre | 3 T 37 | e_taiko+grue | 700 | as.35 crit.20 ms.06 | Energize:90 | cercle de petits tambours, éclairs
+t_repetition | Ōyumi à répétition | 3 T 26 | e_yumi+e_faucon | 500 | ad20 as.55 crit.15 | Rage:.05 | arbalète à chargeur de bois
+t_pelerin | Flèches du faucon pèlerin | 3 T 28 | e_faucon+wakizashi | 600 | ad45 as.20 crit.20 | Swift:.15 | flèches à empennage brun, faucon
+t_ecarlate | Arc de soie écarlate | 3 T 13 | e_soie+e_carquois | 500 | ad40 as.15 crit.20 ls.12 | | arc tendu de fil rouge sang
+t_brise | Arc brise-armure | 3 T 13 | e_carquois+obsidienne | 700 | ad40 crit.20 apen.30 | | arc renforcé de fer, flèche lourde
+t_chasseur | Pointes du chasseur de démons | 3 T 25 | e_barbelee+e_carquois | 500 | ad35 as.15 crit.20 | Wound:1 Giant:.08 | flèches à talismans collés
+t_est | Arc du vent d'est | 3 T 13 | e_bandeau+e_yugake | 600 | as.40 crit.20 ms.10 | Momentum:.15 | arc léger vert, feuilles emportées
+t_phenix | Plume du phénix | 3 T 28 | e_yugake+calebasse | 700 | ad25 as.20 crit.20 ls.08 | Lifeline:300 | grande plume de feu rouge et or
+t_geants | Arc tueur de géants | 3 T 13 | e_frelon+wakizashi | 700 | ad35 as.30 | OnHitHp:.05 | arc épais, flèche énorme
+t_givre | Arc de givre | 3 T 13 | e_yumi+corail | 800 | as.40 hp200 | Chill:.25 OnHit:15 | arc de glace bleue, stalactites
+t_tanegashima | Arquebuse tanegashima | 3 T 28 | e_carquois+wakizashi | 700 | ad60 crit.20 | Execute:.06 | arquebuse à mèche, fumée
+t_hurlant | Shuriken du vent hurlant | 3 T 24 | e_bandeau+e_frelon | 500 | as.45 ms.08 | Energize:70 | étoile de jet tourbillonnante
+t_aube | Arc de l'aube | 3 T 13 | e_faucon+e_yumi | 400 | ad25 as.60 crit.15 | | arc rose et or, soleil naissant
+t_fuma | Lames tournoyantes fūma | 3 T 24 | e_yugake+e_taiko | 400 | as.40 crit.20 | Swift:.2 OnHit:20 | grand shuriken à quatre lames
+t_grues | Arc des mille grues | 3 T 13 | e_carquois+e_yugake | 500 | ad20 as.15 crit.40 | | arc blanc, guirlande de grues en papier
+t_sanctuaire | Arc du gardien du sanctuaire | 3 T 13 | e_yumi+sode | 800 | as.40 hp200 armor20 | ActShield:300 | arc vermillon, corde sacrée
+t_kabura | Flèche sifflante kabura-ya | 3 T 25 | e_barbelee+e_bandeau | 600 | ad15 as.35 ms.08 | Wound:1 Chill:.15 | flèche à bulbe percé
+t_crepuscule | Arc du crépuscule | 3 T 13 | e_soie+e_frelon | 600 | ad20 as.40 ls.10 | OnHit:30 | arc violet et orange
+
+# ------------------------------------------------------------------ légendaires — assassin (21)
+s_maitre | Lame du maître shinobi | 3 S 5 | e_shinobi+wakizashi | 700 | ad60 leth18 | | sabre droit noir, tresse rouge
+s_minuit | Kusarigama de minuit | 3 S 35 | e_kusarigama+e_shinobi | 400 | ad55 leth16 haste15 | | faucille et chaîne bleu nuit, lune
+s_corbeau | Cape du corbeau | 3 S 18 | e_cape+e_shinobi | 400 | ad45 leth14 mr35 | Lifeline:250 | cape de plumes noires
+s_chat | Griffes du chat fantôme | 3 S 35 | e_nekote+wakizashi | 700 | ad50 as.20 leth12 | Swift:.2 | griffes translucides, yeux de chat
+s_souffle | Dague du souffle coupé | 3 S 5 | e_shinobi+affutoir | 800 | ad50 leth15 haste15 | Execute:.07 | dague fine, volute de souffle
+s_tengu | Bombes fumigènes du tengu | 3 S 29 | e_fumee+wakizashi | 700 | ad50 leth12 ms.08 | ActHaste:.3 | bombes rouges, masque de tengu
+s_fugu | Venin de fugu concentré | 3 S 20 | e_fugu+e_barbelee | 500 | ad45 as.15 leth10 omni.06 | Wound:1 | fiole violette, poisson-globe
+s_menpo | Masque menpō du démon | 3 S 41 | e_menpo+e_shinobi | 500 | ad45 hp100 leth12 haste15 ten.20 | | masque de fer grimaçant à crocs
+s_faucheur | Ombre du faucheur | 3 S 19 | e_kusarigama+nodachi | 500 | ad70 leth12 haste10 | Giant:.10 | faux d'ombre sans manche visible
+s_jorogumo | Fil de la jorōgumo | 3 S 31 | e_makibishi+e_shinobi | 500 | ad45 hp250 leth14 | Chill:.25 | bobine de fil d'araignée, araignée dorée
+s_eclipse | Lame de l'éclipse | 3 S 12 | e_cape+e_crocs | 500 | ad45 leth10 mr25 omni.08 | | lame noire à tranchant de lumière
+s_mukade | Dard du mukade | 3 S 25 | e_fugu+obsidienne | 700 | ad45 leth16 omni.06 | OnHitHp:.03 | dard segmenté de mille-pattes rouge
+s_trois | Shuriken à trois lames | 3 S 24 | e_nekote+e_fumee | 500 | ad40 as.15 leth14 ms.06 | Energize:60 | shuriken triangulaire
+s_sans_nom | Sabre de l'assassin sans nom | 3 S 0 | e_shinobi+e_daisho | 400 | ad70 leth14 haste12 | TrophyAd:5 | sabre nu, sans garde ni signature
+s_brume | Wakizashi de la brume | 3 S 0 | e_fumee+e_menpo | 500 | ad35 leth10 ms.08 haste15 ten.20 | Momentum:.2 | sabre court dissous dans la brume
+s_yurei | Lame fantôme du yūrei | 3 S 11 | e_shinobi+hankyu | 700 | ad45 as.25 leth12 | ActFury:.5 | lame spectrale bleu pâle
+s_orochi | Croc de l'orochi | 3 S 5 | e_fugu+e_kusarigama | 500 | ad50 leth12 haste10 omni.06 | Burn:.02 | croc de serpent géant, huit écailles
+s_vide | Lame du vide nocturne | 3 S 11 | e_cape+e_kusarigama | 500 | ad45 leth12 mr30 haste12 | ActCleanse:1 | lame indigo constellée
+s_traitre | Tantō du traître | 3 S 5 | e_shinobi+grue | 800 | ad45 leth12 crit.20 | CritPower:.15 | poignard caché dans un éventail
+s_tigre | Griffes de l'ombre du tigre | 3 S 35 | e_nekote+e_crocs | 500 | ad45 as.15 leth10 omni.09 | | griffes rayées orange et noir
+s_tetes | Chaîne du preneur de têtes | 3 S 31 | e_kusarigama+e_makibishi | 500 | ad40 hp250 leth14 haste10 | ActDash:4 | longue chaîne à crochet
+
+# ------------------------------------------------------------------ légendaires — mage (22)
+m_onmyoji | Coiffe du grand onmyōji | 3 M 14 | e_gohei+gemme | 600 | ap130 | Amp:.25 | haute coiffe noire, étoile à cinq branches
+m_vide | Bâton du vide étoilé | 3 M 15 | e_givre+e_gohei | 400 | ap85 mpenp.35 | | bâton noir, orbe de nuit étoilée
+m_follets | Lanterne des feux follets | 3 M 47 | e_braise+e_ames | 500 | ap70 hp400 | Burn:.04 | lanterne entourée de flammes bleues
+m_maree | Orbe de la marée montante | 3 M 29 | e_miroir+e_calice_m | 400 | ap70 mana800 haste15 | ManaAp:.03 | sphère d'eau tourbillonnante
+m_sablier | Sablier du temps suspendu | 3 M 45 | e_sablier+e_gohei | 500 | ap90 armor40 | ActStasis:2.5 | sablier doré, sable figé en l'air
+m_tempete | Éventail de la tempête | 3 M 27 | e_plumes+perle | 700 | ap85 ms.10 | ActNuke:180 | grand éventail, tornade
+m_haikus | Recueil des mille haïkus | 3 M 1 | e_haiku+perle | 700 | ap85 haste30 | | épais recueil, pages envolées
+m_givre | Sceptre de givre éternel | 3 M 24 | e_ames+e_gohei | 400 | ap90 hp350 | Frost:.25 | sceptre de glace, flocon
+m_raijin | Talisman du dieu foudre | 3 M 37 | e_talisman+perle | 700 | ap85 haste15 mpen10 | Energize:100 | talisman doré, éclair triple
+m_kitsune | Masque du kitsune blanc | 3 M 41 | e_braise+e_givre | 500 | ap75 hp250 mpen12 | Wound:1 | masque de renard blanc, marques rouges
+m_yukionna | Voile de la dame des neiges | 3 M 18 | e_brume+e_gohei | 500 | ap85 mr45 | Lifeline:300 | voile blanc givré, flocons
+m_ryujin | Perle du dragon des mers | 3 M 29 | e_miroir+gemme | 600 | ap110 mana500 | Giant:.10 | perle géante tenue par une griffe
+m_errantes | Grimoire des âmes errantes | 3 M 1 | e_haiku+sutra | 900 | ap60 haste20 | Trophy:12 | livre sombre, âmes qui s'échappent
+m_celeste | Bâton du pèlerin céleste | 3 M 9 | e_calice_m+e_ames | 500 | ap65 hp300 mana500 haste10 | ManaAp:.02 | bâton à anneaux, nuage
+m_phenix | Braise du phénix | 3 M 28 | e_braise+e_haiku | 500 | ap75 hp200 haste20 omni.08 | | plume-braise rouge orangé
+m_autre | Miroir de l'autre monde | 3 M 22 | e_miroir+e_brume | 500 | ap70 mana400 mr35 | ActCleanse:1 | miroir au reflet violet inversé
+m_exorciste | Lame-talisman de l'exorciste | 3 M 21 | e_frelon+e_gohei | 500 | ap80 as.35 | OnHit:45 | sabre couvert de talismans
+m_stratege | Éventail de fer du stratège | 3 M 27 | e_plumes+e_sablier | 500 | ap70 armor30 ms.08 haste10 | ActShield:250 | éventail de guerre métallique
+m_effondrement | Sutra de l'effondrement | 3 M 1 | e_givre+gemme | 600 | ap105 mpen15 | Execute:.05 | rouleau noir aux caractères rouges
+m_conteur | Lampe du conteur | 3 M 47 | e_ames+e_haiku | 500 | ap70 hp250 haste20 | Scorch:18 | lampe à huile, cent mèches
+m_passage | Clochette du passage | 3 M 31 | e_plumes+e_talisman | 500 | ap75 ms.10 haste15 mpen8 | Swift:.2 | clochette d'argent, onde sonore
+m_fleau | Fléau-encensoir du moine | 3 M 33 | e_iai+e_gohei | 400 | ap80 mana300 haste15 | Spellblade:.8 | encensoir au bout d'une chaîne
+
+# ------------------------------------------------------------------ légendaires — défenseur (22)
+d_fer | Armure du shogun de fer | 3 D 17 | e_do+e_kabuto | 500 | hp450 armor80 | | grande armure sombre à lacets rouges
+d_cerf | Kabuto aux bois de cerf | 3 D 43 | e_kabuto+obi | 600 | hp800 armor30 regen6 | | casque orné de grands bois
+d_genbu | Carapace du genbu | 3 D 34 | e_ecaille+e_chataigne | 500 | hp200 armor90 regen5 | Thorns:35 | carapace noire, serpent enroulé
+d_moine | Manteau du grand moine | 3 D 4 | e_pelerin+e_yurei | 500 | hp450 mr75 regen5 | | manteau safran et or
+d_volcan | Cœur de braise du volcan | 3 D 16 | e_pierre+e_kabuto | 500 | hp500 armor45 | Scorch:25 | cœur de lave dans une cage de fer
+d_pic | Gantelet du pic gelé | 3 D 21 | e_gantelet+e_do | 400 | armor75 mana400 haste20 | Chill:.2 | gantelet de glace massive
+d_sanctuaire | Égide du sanctuaire | 3 D 22 | e_egide+e_pelerin | 500 | hp350 mr70 | Lifeline:400 | bouclier vermillon, torii gravé
+d_komainu | Masque du gardien komainu | 3 D 41 | e_brassard+e_kabuto | 500 | hp550 armor50 regen4 | Guard:12 | masque de chien-lion de pierre
+d_yokozuna | Ceinture du grand yokozuna | 3 D 3 | e_sumo+obi | 600 | hp1000 | HpAd:.015 | énorme corde sacrée tressée
+d_gashadokuro | Armure d'os du gashadokuro | 3 D 17 | e_chataigne+e_sumo | 500 | hp600 armor45 | Thorns:30 Wound:1 | armure de côtes géantes
+d_yurei | Capuche du yūrei errant | 3 D 18 | e_yurei+e_egide | 500 | hp500 mr55 ten.20 | | capuche blanche flottante
+d_phenix | Plume du phénix immortel | 3 D 28 | e_do+wakizashi | 700 | ad40 armor55 | Revive:1 | plume d'or dans un médaillon
+d_miroir | Bouclier-miroir de la kami | 3 D 22 | e_pelerin+e_gantelet | 500 | armor30 mr65 mana300 haste15 | ActShield:350 | bouclier-miroir à rayons solaires
+d_tambour | Tambour de guerre du clan | 3 D 37 | e_nobori+e_kabuto | 500 | hp500 armor40 haste15 | Aura:15 | grand tambour sur cadre de bois
+d_pavois | Pavois du mur de bambou | 3 D 22 | e_brassard+e_ecaille | 500 | hp250 armor80 regen6 | Guard:15 | haut pavois de bambou vert
+d_koi | Cuirasse d'écailles de koï | 3 D 17 | e_yurei+e_do | 400 | hp350 armor55 mr35 | | cuirasse d'écailles orange et blanches
+d_montagne | Pierre de la montagne sacrée | 3 D 34 | e_sumo+e_ecaille | 500 | hp650 armor50 regen5 ten.20 | | rocher ceint d'une corde sacrée
+d_sode | Sode du démon rouge | 3 D 22 | e_kabuto+massette | 700 | ad25 hp500 armor30 | HpAd:.02 | épaulières rouges à cornes
+d_yamabushi | Manteau de neige du yamabushi | 3 D 4 | e_pelerin+gourde | 700 | hp200 mr70 haste15 | Momentum:.12 | manteau blanc à pompons
+d_enclume | Chaînes de l'enclume | 3 D 31 | e_do+e_chataigne | 500 | armor100 | ActSlow:.5 | lourdes chaînes de fer, enclume
+d_marais | Voile de l'esprit du marais | 3 D 18 | e_yurei+e_brume | 500 | ap30 hp350 mr60 omni.06 | | voile vert d'eau, roseaux
+d_jade | Gardien de jade | 3 D 22 | e_egide+e_brassard | 500 | hp450 armor25 mr30 regen4 | Guard:10 | statuette-bouclier de jade
+
+# ------------------------------------------------------------------ légendaires — soutien (20)
+u_ancetres | Encensoir des ancêtres | 3 U 15 | e_encensoir+e_kagura | 500 | ap45 hp200 haste15 mregen5 | ActHeal:200 | encensoir d'or, volutes en visages
+u_clan | Bannière du clan uni | 3 U 46 | e_nobori+e_kagura | 500 | hp350 armor25 haste20 mregen2 | Aura:18 | grande bannière à blason
+u_serenite | Bol à thé de la sérénité | 3 U 20 | e_bol+e_encensoir | 500 | ap40 mr40 haste20 mregen6 | ActCleanse:1 | bol céladon, fleur de cerisier
+u_kagura | Grelots de la danse kagura | 3 U 31 | e_kagura+e_plumes | 500 | ap45 hp200 ms.10 haste15 mregen2 | ActHaste:.25 | grelots dorés à longs rubans
+u_passeur | Lanterne du passeur | 3 U 47 | e_kagura+e_kabuto | 500 | hp550 armor25 haste15 | ActShield:300 | lanterne de barque, brume
+u_portes | Sceau du gardien des portes | 3 U 44 | e_nobori+e_egide | 500 | hp400 armor20 mr30 haste10 | Aura:12 | grand sceau de pierre rouge
+u_furin | Carillon du vent fūrin | 3 U 31 | e_encensoir+e_plumes | 500 | ap55 ms.10 haste15 mregen4 | Swift:.15 | clochette de verre, papier suspendu
+u_marchand | Bourse du marchand ambulant | 3 U 39 | e_kagura+corail | 600 | hp400 haste15 mregen2 | Income:4 | bourse rebondie, pièces percées
+u_preteur | Balance du prêteur | 3 U 39 | e_kagura+gourde | 700 | hp300 haste20 | Bounty:3 Income:3 | balance à plateaux, lingots
+u_stratege | Rouleau du stratège | 3 U 1 | e_encensoir+e_haiku | 400 | ap60 haste30 mregen4 | | carte de bataille enroulée
+u_shimenawa | Shimenawa de protection | 3 U 31 | e_nobori+e_pelerin | 500 | hp250 armor20 mr60 haste10 | Aura:15 | corde sacrée à papiers en zigzag
+u_sifflet | Sifflet du montagnard | 3 U 23 | e_kagura+ruban | 700 | hp200 as.15 ms.08 haste15 mregen2 | ActFury:.4 | sifflet de bambou, plume
+u_purification | Clochette de purification | 3 U 31 | e_bol+e_kagura | 500 | hp200 mr35 haste20 mregen6 | ActHeal:250 | clochette à manche, eau claire
+u_gunbai | Éventail de commandement gunbai | 3 U 27 | e_nobori+wakizashi | 700 | ad30 hp250 armor20 haste15 | Aura:10 Siege:.2 | éventail rigide laqué, soleil et lune
+u_presage | Miroir du présage | 3 U 22 | e_bol+e_miroir | 500 | ap45 mana400 mr30 haste15 mregen5 | ManaFlow:6 | miroir octogonal, nuages
+u_brasseur | Gourde du brasseur | 3 U 20 | e_encensoir+gourde | 700 | ap35 hp250 haste20 mregen4 | | grosse gourde double, tasse
+u_festival | Tambourin du festival | 3 U 37 | e_kagura+e_bandeau | 500 | hp200 as.20 ms.10 haste15 | Swift:.25 | tambourin à rubans de fête
+u_teru | Poupée teru-teru-bōzu | 3 U 18 | e_encensoir+e_brume | 500 | ap55 mr35 haste10 mregen4 | Lifeline:250 | petite poupée de tissu blanc suspendue
+u_pecheur | Filet du pêcheur d'âmes | 3 U 31 | e_nobori+e_makibishi | 500 | ad15 hp400 armor20 leth6 haste10 | Chill:.3 | filet lesté, lueurs prises au piège
+u_souhaits | Pierre à souhaits du temple | 3 U 34 | e_bol+e_egide | 500 | hp250 mr55 haste15 mregen4 ten.20 | Guard:8 | pierre ronde couverte de vœux en papier

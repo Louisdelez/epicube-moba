@@ -1,0 +1,10 @@
+[package]
+name = "epicube-moba-server"
+version = "0.1.0"
+description = "Epicube MOBA : serveur de partie autoritaire et bots."
+license = "MIT"
+edition = "2021"
+
+[dependencies]
+shared = { path = "../shared", package = "epicube-moba-shared" }
+glam = "0.27"
